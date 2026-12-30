@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" role="img" aria-label="Titus T Jose. Generalist: distributed systems, electronics, compilers and tiny tools.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b1464"/>
+      <stop offset=".55" stop-color="#6d1b7b"/>
+      <stop offset="1" stop-color="#e0533d"/>
+    </linearGradient>
+    <clipPath id="r"><rect width="840" height="240" rx="18"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: #fff; }
+    .t { fill: none; stroke: #fff; stroke-opacity: .35; stroke-width: 2.5; stroke-linejoin: round; }
+    .p { fill: none; stroke: #ffd166; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 14 400; stroke-dashoffset: 14; animation: go 4s linear infinite; }
+    .b { animation-delay: 1.3s; }
+    .c { animation-delay: 2.6s; }
+    @keyframes go { to { stroke-dashoffset: -260; } }
+    @media (prefers-reduced-motion: reduce) { .p { animation: none; } }
+  </style>
+  <g clip-path="url(#r)">
+    <rect width="840" height="240" fill="url(#bg)"/>
+
+    <!-- traces from the chip out to a network of nodes -->
+    <g class="t">
+      <path d="M640 100H600L570 70V44"/>
+      <path d="M640 120H556"/>
+      <path d="M640 140H600L570 170V196"/>
+      <path d="M720 100H752L782 70V44"/>
+      <path d="M720 120H800"/>
+      <path d="M720 140H752L782 170V196"/>
+      <path d="M680 80V34"/>
+      <path d="M680 160V206"/>
+    </g>
+    <path class="p" d="M640 100H600L570 70V44"/>
+    <path class="p b" d="M720 140H752L782 170V196"/>
+    <path class="p c" d="M720 100H752L782 70V44"/>
+    <path class="p b" d="M640 140H600L570 170V196"/>
+    <path class="p" d="M680 160V206"/>
+
+    <rect x="640" y="80" width="80" height="80" rx="10" fill="#160f4a" stroke="#fff" stroke-width="2.5"/>
+    <path d="M668 106L654 120L668 134M692 106L706 120L692 134" fill="none" stroke="#ffd166" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <g stroke="#fff" stroke-width="2.5">
+      <circle cx="570" cy="38" r="9" fill="#2ec4b6"/>
+      <circle cx="548" cy="120" r="9" fill="#ffd166"/>
+      <circle cx="570" cy="202" r="9" fill="#ff7096"/>
+      <circle cx="680" cy="28" r="9" fill="#ff7096"/>
+      <circle cx="680" cy="212" r="9" fill="#2ec4b6"/>
+      <circle cx="782" cy="38" r="9" fill="#ffd166"/>
+      <circle cx="808" cy="120" r="9" fill="#2ec4b6"/>
+      <circle cx="782" cy="202" r="9" fill="#ff7096"/>
+    </g>
+
+    <text x="44" y="112" font-size="54" font-weight="700">Titus T Jose</text>
+    <text x="46" y="152" font-size="21">Generalist. Distributed systems, electronics,</text>
+    <text x="46" y="181" font-size="21">compilers and tiny tools.</text>
+  </g>
+</svg>
