@@ -12,13 +12,13 @@
   <text x="24" y="102" font-size="16">The nano disk utility for Windows 11.</text>
   <text x="24" y="125" font-size="16">See what fills your drive and clear it.</text>
   <g fill="#fff" fill-opacity=".16">
-    <rect x="24" y="152" width="82" height="28" rx="14"/>
-    <rect x="114" y="152" width="112" height="28" rx="14"/>
-    <rect x="234" y="152" width="136" height="28" rx="14"/>
+    <rect x="24" y="152" width="112" height="28" rx="14"/>
+    <rect x="144" y="152" width="112" height="28" rx="14"/>
+    <rect x="264" y="152" width="112" height="28" rx="14"/>
   </g>
-  <g font-size="14" text-anchor="middle">
-    <text x="65" y="171">Portable</text>
-    <text x="170" y="171">About 600 KB</text>
-    <text x="302" y="171">Written in Blood</text>
+  <g font-size="13" text-anchor="middle">
+    <text x="80" y="171">Portable</text>
+    <text x="200" y="171">About 600 KB</text>
+    <text x="320" y="171">Written in Blood</text>
   </g>
 </svg>
